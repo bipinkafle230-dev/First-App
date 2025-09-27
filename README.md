@@ -1,7 +1,3 @@
-# First-App
-# Connect Through Creativity
-
-
 # CreativeConnectApp
 
 CreativeConnectApp is a collaborative platform designed for creative individuals to connect, showcase their work, and find collaboration opportunities. This application allows users to discover various posts, network with other creatives, and participate in collaborative projects.
